@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>For Vis, with love ♡</title>
+  <meta name="description" content="A little world, just for you.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f4c2cf">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23e58fa8' d='M2 3h4v1h4V3h4v5h-1v1h-1v1h-1v1H9v1H7v-1H5v-1H4V9H3V8H2z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Pixelify+Sans:wght@400;600&family=Silkscreen&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body data-screen="lock">
+
+<header class="topbar">
+  <button class="back" id="backBtn" hidden>← back to room</button>
+  <span class="brand" id="brand">♡ FOR VIS, WITH LOVE</span>
+  <span class="tag">A LITTLE WORLD, JUST FOR YOU ✧</span>
+</header>
+
+<main>
+
+<section class="screen on" id="lock" data-bg="gingham">
+  <div class="lock-grid">
+    <div class="lock-intro">
+      <h1 class="pixel">a little world,<br>just for you.</h1>
+      <p class="script">Some things are too special for a group chat.</p>
+      <div class="lock-polaroid">
+        <figure class="polaroid tilt-l">
+          <span class="tape"></span>
+          <div class="photo ph" data-src="assets/img/photos/lock.jpg"><span>your photo<br>belongs here</span></div>
+          <figcaption>a moment with you ♡</figcaption>
+        </figure>
+        <div class="psst">
+          <p class="script">psst…<br>this one's<br>only for you ♡</p>
+          <small>a birthday keepsake</small>
+          <svg class="bow" viewBox="0 0 64 40" aria-hidden="true"><use href="#i-bow"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="win lock-win" id="lockWin">
+      <div class="win-bar"><span>♡ a tiny secret</span><span>– ×</span></div>
+      <div class="win-body">
+        <h2 class="pixel sm" id="lockTitle">knock, knock...</h2>
+        <p class="small" id="lockSub">enter your four-digit secret</p>
+        <div class="code-boxes" id="codeBoxes" aria-live="polite">
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <div class="keypad" id="keypad">
+          <button>1</button><button>2</button><button>3</button>
+          <button>4</button><button>5</button><button>6</button>
+          <button>7</button><button>8</button><button>9</button>
+          <button data-k="clear" aria-label="clear">'</button><button>0</button><button data-k="ok" aria-label="unlock">#</button>
+        </div>
+        <p class="hint" id="lockHint"></p>
+        <p class="keys-hint"><span>' clear</span><span># unlock</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="gift">
+  <p class="eyebrow">01 / A SPECIAL DELIVERY</p>
+  <h1 class="pixel" id="giftTitle">Happy Birthday, Vis!</h1>
+  <p class="script" id="giftSub">A little paper, a little ribbon, a lot of love.</p>
+  <div class="gift-stage" id="giftStage">
+    <div class="gift-glow"></div>
+    <div class="confetti" id="giftConfetti"></div>
+    <svg class="gift" viewBox="0 0 240 230" id="giftSvg" aria-label="gift box">
+      <ellipse cx="120" cy="208" rx="98" ry="12" fill="#e6c8bc"/>
+      <g id="giftLid" class="gift-lid">
+        <rect x="14" y="58" width="212" height="24" fill="#dab388" stroke="#694654" stroke-width="3"/>
+        <rect x="100" y="58" width="40" height="24" fill="#a4bfd1"/>
+        <path d="M120 58 L68 18 L52 28 L52 46 L102 62 Z" fill="#a4bfd1" stroke="#694654" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M120 58 L172 18 L188 28 L188 46 L138 62 Z" fill="#a4bfd1" stroke="#694654" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M62 30 L98 50 M178 30 L142 50" stroke="#fff4e6" stroke-width="4" stroke-linecap="round"/>
+        <rect x="106" y="42" width="28" height="22" fill="#bbd1de" stroke="#694654" stroke-width="3"/>
+      </g>
+      <g id="giftBox" class="gift-boxg">
+        <rect x="26" y="82" width="188" height="120" fill="#c99a6b" stroke="#694654" stroke-width="3"/>
+        <rect x="34" y="90" width="172" height="104" fill="#dab388"/>
+        <rect x="103" y="82" width="34" height="120" fill="#a4bfd1"/>
+        <rect x="111" y="82" width="6" height="120" fill="#bbd1de"/>
+        <path d="M56 118l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#ffe79a"/>
+        <path d="M178 150l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#f4c2cf"/>
+        <text x="146" y="140" font-family="Silkscreen,monospace" font-size="13" fill="#694654" opacity=".8" letter-spacing="3">VIS</text>
+      </g>
+    </svg>
+  </div>
+  <p class="small" id="giftHelp">click to open your gift</p>
+  <button class="btn" id="giftBtn">open my gift ♡</button>
+</section>
+
+<section class="screen" id="room">
+  <h1 class="pixel sm">Vis's Little Birthday Room</h1>
+  <p class="script">the world can wait. this little corner is yours.</p>
+  <div class="room-frame">
+    <img src="assets/img/room.png" alt="A cozy pixel bedroom at night" width="1120" height="616">
+    <button class="hot" style="left:17%;top:25.5%" data-go="memories">✦ Memories</button>
+    <button class="hot" style="left:50.4%;top:46%" data-go="profile">✦ Profile</button>
+    <button class="hot" style="left:74.8%;top:35.5%" data-go="letters">✦ Letters</button>
+    <button class="hot" style="left:83.8%;top:40.5%" data-go="jar">✦ Star Jar</button>
+    <button class="hot below" style="left:22.8%;top:55%" data-go="player">✦ Music</button>
+    <button class="hot" style="left:95%;top:57%" data-go="cake">✦ Cake</button>
+  </div>
+  <div class="room-nav">
+    <button class="hot" data-go="player">✦ Music</button>
+    <button class="hot" data-go="memories">✦ Memories</button>
+    <button class="hot" data-go="letters">✦ Letters</button>
+    <button class="hot" data-go="jar">✦ Star Jar</button>
+    <button class="hot" data-go="profile">✦ Profile</button>
+    <button class="hot" data-go="cake">✦ Cake</button>
+  </div>
+  <button class="musicbar" id="musicToggle" aria-pressed="false">♫ music off · quiet little moments</button>
+</section>
+
+<section class="screen" id="player">
+  <p class="script top">a soundtrack for your little universe</p>
+  <div class="win player-win">
+    <svg class="bow bow-corner" viewBox="0 0 64 40" aria-hidden="true"><use href="#i-bow"/></svg>
+    <div class="win-bar"><span>♡ Vis Player</span><span>– ×</span></div>
+    <div class="player-body">
+      <div class="deck">
+        <svg class="vinyl" id="vinyl" viewBox="0 0 160 160" aria-hidden="true"><use href="#i-vinyl"/></svg>
+        <p class="tiny" id="npLabel">NOW PLAYING · SIDE A</p>
+        <h2 class="pixel xs" id="npTitle">Blessing</h2>
+        <p class="tiny" id="npArtist">BLESSING</p>
+        <div class="progress">
+          <input type="range" id="seek" min="0" max="100" value="0" aria-label="seek">
+          <div class="times"><span id="tCur">0:00</span><span id="tDur">3:04</span></div>
+        </div>
+        <div class="ctrls">
+          <button class="btn sm" id="prevBtn" aria-label="previous">«</button>
+          <button class="btn sm" id="playBtn">play</button>
+          <button class="btn sm" id="nextBtn" aria-label="next">»</button>
+        </div>
+      </div>
+      <div class="tracks">
+        <p class="script">songs that remind me of you</p>
+        <ol id="trackList"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="memories">
+  <h1 class="pixel" id="memTitle">the little things, kept forever.</h1>
+  <p class="script" id="memSub">not perfect pictures. just perfectly us.</p>
+  <div class="gingham-frame" id="memFrame">
+    <div class="album" id="album"></div>
+    <div class="memory-open" id="memOpen" hidden>
+      <figure class="polaroid" id="memPol"><span class="tape"></span><div class="photo ph" id="memPhoto"><span>your photo<br>belongs here</span></div><figcaption id="memCap"></figcaption></figure>
+      <div class="memory-note">
+        <p class="script big">dear Vis,</p>
+        <p class="script" id="memNote"></p>
+        <small id="memDate"></small>
+      </div>
+      <button class="btn sm back-album" id="memBack">back to the album</button>
+    </div>
+    <div class="filmstrip"></div>
+  </div>
+  <p class="tiny center" id="memHelp">tap a polaroid to stay a little longer ♡</p>
+</section>
+
+<section class="screen" id="letters">
+  <h1 class="pixel" id="lettersTitle">a few words, just for you.</h1>
+  <p class="script" id="lettersSub">for all the versions of your day ♡</p>
+
+  <div class="envelopes" id="envelopes"></div>
+  <p class="tiny center" id="lettersHelp">choose the letter your heart needs today.</p>
+
+  <div class="letter-opening" id="letterOpening" hidden>
+    <div class="note-card"><p class="script big">dear Vis,</p><p class="script">a little love is on its way…</p></div>
+    <svg class="env-big" viewBox="0 0 160 100" aria-hidden="true"><use href="#i-envelope"/></svg>
+    <button class="btn" id="unfoldBtn">unfold the letter ♡</button>
+  </div>
+
+  <div class="letter-view" id="letterView" hidden>
+    <img class="lilies" src="assets/img/lilies.png" alt="" width="180" height="240">
+    <div class="letter-wrap">
+      <article class="letter">
+        <span class="tape"></span>
+        <span class="heart">♡</span>
+        <p class="script big">dear Vis,</p>
+        <div id="letterBody"></div>
+        <p class="script signoff" id="letterSign"></p>
+        <small>♡ sealed with love</small>
+      </article>
+      <button class="btn sm" id="letterBack">back to the letters</button>
+    </div>
+  </div>
+</section>
+
+<section class="screen" id="jar">
+  <h1 class="pixel">a jar full of good things.</h1>
+  <p class="script">one tiny star. one little reminder.</p>
+  <div class="jar-grid">
+    <svg class="jar" id="jarSvg" viewBox="0 0 160 240" aria-label="jar of stars"></svg>
+    <div class="jar-side" id="jarSide">
+      <p class="script big">I folded a little love<br>into every corner.</p>
+      <p class="small">Pick any star. There's something sweet inside,<br>just waiting for you.</p>
+      <p class="sparks">✧ ♡ ✦</p>
+    </div>
+    <div class="star-note" id="starNote" hidden>
+      <p class="tiny">✦ a tiny truth ✦</p>
+      <p class="script big" id="starText"></p>
+      <small>keep this one close ♡</small>
+    </div>
+  </div>
+  <button class="btn" id="starBtn">pick a random star</button>
+  <p class="tiny center" id="starCount">stars opened: 0/20</p>
+</section>
+
+<section class="screen" id="profile">
+  <h1 class="pixel">Vis's Character Sheet</h1>
+  <p class="script">a rare kind of human. a forever kind of friend.</p>
+  <div class="sheet">
+    <div class="sheet-left">
+      <h2 class="pixel xs">♡ VIS ♡</h2>
+      <img class="avatar" id="avatar" src="assets/img/vis-avatar.jpg" alt="Vis" width="190" height="190">
+      <p class="pixel xs" id="pTitle"></p>
+      <p class="tiny">birthday: <span id="pBday"></span></p>
+      <p class="tiny">zodiac: <span id="pZodiac"></span></p>
+      <h3 class="pixel xs">Favorite things</h3>
+      <p class="script" id="pFav"></p>
+    </div>
+    <div class="sheet-right">
+      <h3 class="pixel xs">Loved Gifts</h3>
+      <div class="chips" id="loved"></div>
+      <h3 class="pixel xs">Liked Gifts</h3>
+      <div class="chips" id="liked"></div>
+    </div>
+    <i class="tab t1"></i><i class="tab t2"></i><i class="tab t3"></i>
+  </div>
+</section>
+
+<section class="screen" id="cake">
+  <h1 class="pixel" id="cakeTitle">close your eyes, make a wish.</h1>
+  <p class="script" id="cakeSub">a little candle for a very big heart.</p>
+  <div class="cake-stage" id="cakeStage">
+    <div class="cake-amb" id="cakeAmbient"></div>
+    <div class="confetti" id="cakeConfetti"></div>
+    <svg class="cake" viewBox="0 0 180 180" shape-rendering="crispEdges" id="cakeSvg" aria-label="birthday cake"></svg>
+  </div>
+  <button class="btn cta" id="cakeBtn">make a wish ✦</button>
+</section>
+
+<section class="screen" id="bloom">
+  <img class="lilies sm" src="assets/img/lilies.png" alt="" width="120" height="160">
+  <p class="eyebrow">✧ FOR ALL YOUR NEXT CHAPTERS ✧</p>
+  <h1 class="script huge" id="bloomTitle"></h1>
+  <p class="script" id="bloomLines"></p>
+  <p class="script">from <span id="fromName"></span> ♡</p>
+  <button class="btn" id="replayBtn">replay the little magic ↻</button>
+</section>
+
+</main>
+
+<footer class="bottombar">
+  <span>made of little things, just like us. ♡</span>
+  <span>✧ take your time here</span>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-bow" viewBox="0 0 64 40">
+      <path d="M32 20 L6 6 L3 22 L8 34 L26 24 Z" fill="#a4bfd1" stroke="#68577d" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M32 20 L58 6 L61 22 L56 34 L38 24 Z" fill="#a4bfd1" stroke="#68577d" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M10 12l14 7M54 12L40 19" stroke="#fff4e6" stroke-width="2" stroke-linecap="round"/>
+      <path d="M28 24l-4 14M36 24l4 14" stroke="#68577d" stroke-width="2" stroke-linecap="round"/>
+      <rect x="26" y="14" width="12" height="12" rx="2" fill="#bbd1de" stroke="#68577d" stroke-width="2"/>
+    </symbol>
+    <symbol id="i-envelope" viewBox="0 0 160 100">
+      <rect x="2" y="2" width="156" height="96" fill="#fff4e6" stroke="#694654" stroke-width="2.5"/>
+      <rect x="2" y="2" width="156" height="9" fill="#f4c2cf"/>
+      <path d="M2 98 L66 50 M158 98 L94 50 M2 11 L80 62 L158 11" stroke="#c99a6b" stroke-width="1.6" fill="none"/>
+      <path d="M80 70c-12-9-16-16-9-21 4-3 8-1 9 3 1-4 5-6 9-3 7 5 3 12-9 21z" fill="#e58fa8" stroke="#694654" stroke-width="2" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-vinyl" viewBox="0 0 160 160">
+      <circle cx="80" cy="80" r="78" fill="#3b2f5c" stroke="#694654" stroke-width="3"/>
+      <g fill="none" stroke="#68577d" stroke-width="1.5"><circle cx="80" cy="80" r="68"/><circle cx="80" cy="80" r="60"/><circle cx="80" cy="80" r="52"/><circle cx="80" cy="80" r="44"/></g>
+      <path d="M28 40l26-20M22 56l20-16" stroke="#fff" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="80" cy="80" r="30" fill="#f4c2cf" stroke="#694654" stroke-width="3"/>
+      <path d="M80 98c-14-10-19-19-11-25 5-4 10-1 11 4 1-5 6-8 11-4 8 6 3 15-11 25z" fill="#e58fa8" stroke="#694654" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="80" cy="80" r="3" fill="#fff4e6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<audio id="audio" preload="none"></audio>
+<script src="js/config.js?v=7"></script>
+<script src="js/app.js?v=5"></script>
+</body>
+</html>
